@@ -1,3 +1,5 @@
 [user]
 	name = Radja Jasmin
 	email = 04231073@student.itk.ac.id
+[credential]
+	helper = store
